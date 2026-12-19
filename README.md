@@ -1,52 +1,40 @@
-# Python Learning Projects
+# Python Learning Projects 🐍
 
-<<<<<<< HEAD
-A collection of beginner Python exercises and small projects created while learning the language.
+A collection of beginner Python exercises and small projects created while learning the language. The folders follow the order in which I learned each topic.
 
 ## Contents
 
-- `01-Basics`: data types, input, arithmetic, area and price calculations.
-- `02-Conditions`: `if`, `elif`, and `else` examples.
-- `03-Random`: random numbers, a PIN guessing exercise, and a coin guessing game.
-- `04-Lists`: basic list operations and simple guessing exercises.
-- `05-Nested-Lists`: a small rabbit placement exercise using a nested list.
-- `06-Games`: Rock, Paper, Scissors (including an earlier version and a later version).
-- `07-Loops`: basic `for` loop examples and range notes.
-- `08-Output-Experiments`: an ASCII-art output example.
+| Folder | Topic | What's inside |
+|--------|-------|---------------|
+| `01-Basics` | Data types, input, arithmetic | area and price calculators, birth year estimator, sum of two digits |
+| `02-Conditions` | `if`, `elif`, `else` | age checker, grade checker, positive / negative / zero |
+| `03-Random` | The `random` module | random numbers, PIN guessing, coin guessing game |
+| `04-Lists` | Lists | book list operations, favorite colors, fruit basket guess |
+| `05-Nested-Lists` | Nested lists | rabbit placement on a grid |
+| `06-Games` | Putting it together | Rock, Paper, Scissors (early and later version) |
+| `07-Loops` | `for` and `while` loops | loop through names, even numbers, `range` notes |
+| `08-Output-Experiments` | Output formatting | ASCII art |
 
-## Notes
+## Requirements
 
-These files are preserved as beginner learning exercises. Some are experiments or incomplete examples and may need improvements. The Rock, Paper, Scissors earlier version is kept separately to show the progression to the later version.
+- [Python 3](https://www.python.org/downloads/)
 
-## Run
-
-Run an individual file with Python 3:
+## How to run
 
 ```bash
 python path/to/file.py
 ```
-=======
-A collection of Python exercises and beginner projects created during my journey of learning Python.
 
-## Topics Covered
+For example:
 
-- Python Basics and Data Types
-- Conditional Statements
-- Random Module
-- Lists and Nested Lists
-- Loops
-- Simple Python Games
-- ASCII Art
+```bash
+python 06-Games/rock_paper_scissors.py
+```
 
-## Projects
+## Notes
 
-This repository includes small programs and exercises focused on practicing Python fundamentals and problem-solving skills.
+These files are kept as beginner learning exercises. Some are experiments and can be improved. The early version of Rock, Paper, Scissors is kept next to the later one to show how my code improved.
 
-## Language
+## Author
 
-Python 3
-
-## About
-
-These projects represent my early programming practice and continuous learning in Python.
->>>>>>> 5eaf56a4db903488b39c88fad48ed3475546c4f1
+**Walid Mohamed**, Computer Science student. [GitHub profile](https://github.com/walidmohamed0309-hash)
